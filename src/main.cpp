@@ -16,3 +16,6 @@ void loop() {
 int myFunctionAdry(int x, int y) {
   return x + y;
 }
+void seguir_linea() {
+    // Lógica para seguir la línea
+}
